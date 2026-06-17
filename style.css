@@ -1,0 +1,20 @@
+/* Customizações Avançadas e Ajustes Finos */
+
+/* Define a cor de fundo cinza-azulada bem leve e limpa idêntica à imagem */
+body {
+    background-color: #f4f7fc;
+}
+
+/* Suavização geral de transições para links e botões */
+a, button {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Scrollbar personalizada e discreta para a Sidebar se necessário */
+aside::-webkit-scrollbar {
+    width: 4px;
+}
+aside::-webkit-scrollbar-thumb {
+    background-color: #e2e8f0;
+    border-radius: 9px;
+}
